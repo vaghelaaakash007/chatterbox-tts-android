@@ -1,4 +1,4 @@
-# Chatterbox TTS Android
+ # Chatterbox TTS Android
 
 On-device multilingual text-to-speech using [Chatterbox](https://github.com/resemble-ai/chatterbox) with ExecuTorch.
 
